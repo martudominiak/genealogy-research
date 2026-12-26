@@ -78,7 +78,7 @@ identifies a person or changes the tree on evidence, the job is no longer small:
 | Before using a script option you don't know | `scripts.md` |
 | When the user has Gramps, or asks about MCP servers | `ai-tools.md` |
 
-<!-- routing: same text in all four skills (scripts/check-skills.py) -->
+<!-- routing: same text in every skill (scripts/check-skills.py) -->
 ## Which skill does what
 
 | The user wants | Skill |
@@ -87,12 +87,13 @@ identifies a person or changes the tree on evidence, the job is no longer small:
 | A person or event in the press of any country: obituary, wedding, court or emigrant notice | `newspaper-archive-search` |
 | A book, address book, clergy list, school report or calendar from Poland; a named Polish digital library; a dLibra link | `digital-library-search` |
 | A picture: old view or postcard, family photo to date or identify, reuse rights | `old-photo-search` |
+| Whether a family was noble: szlachta, coat of arms, armorials (herbarze), legitimation, a noble-origin legend | `nobility-research` |
 
 - **Polish press**: `newspaper-archive-search` first (`--country pl`). It asks eight regional libraries; for the rest run
   `digital-library-search` with `search --name … --content newspapers --type newspaper --skip-libraries` and the ids
   `jagiellonska,sbc,pomorska_bc,baltycka_bc,podkarpacka_bc,kpbc,dbc_wroc,wielkopolska_bc` (in its output `jbc`, `sbc`,
   `pbc`, `bce`, `pbcrz`, `kpbc`, `dbc`, `wbc`; drop from the list any that did not answer). Never run both at once: they ask the same hosts.
-- **Hand over** the name and place forms, date window, `meta.automation` and what was already searched. All four skills
+- **Hand over** the name and place forms, date window, `meta.automation` and what was already searched. All skills
   share one `findings.json`.
 - **Skill not installed?** Do what this one can, give the user links for the rest, and say once that the missing skill
   is at github.com/tajchert/genealogy-research.

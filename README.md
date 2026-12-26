@@ -26,9 +26,9 @@ Most AI genealogy help comes down to "try FamilySearch and Ancestry". This skill
 
 **Coverage:** today's Poland (all three partitions, Upper Silesia, post-1945 resettlement), the former Kresy, Galicia, Ukraine, Belarus, Lithuania, Latvia, Estonia, Czech lands, Austria, Germany (including the former German East), and emigrants to Western Europe, the Nordics, the UK, the Americas, Australia and beyond.
 
-## Side skills: old photos, newspapers and digital libraries
+## Side skills: old photos, newspapers, digital libraries and nobility
 
-Three smaller skills ship alongside it and use the same `findings.json`, so anything they find lands in your tree with a citation. Each one also works on its own.
+Four smaller skills ship alongside it and use the same `findings.json`, so anything they find lands in your tree with a citation. Each one also works on its own.
 
 - **`old-photo-search`** finds photos of an ancestor's village, church, school, fire brigade or army unit in NAC, Polona, the regional digital libraries, fotopolska.eu, Europeana, Wikimedia Commons, the Bundesarchiv, the ÖNB, USHMM and others. Claude now runs the searches itself on the portals that allow it (Polona, Europeana, Wikimedia Commons, fotopolska.eu and the Bundesarchiv are the biggest) and hands you links only for the walled or robots-closed ones (Deutsche Fotothek, USHMM, Herder-Institut) (see [Automated access](#automated-access-robotstxt-and-site-terms)). It dates a family photo from its format, studio stamp, clothing and the writing on the back. It says who might be in it and on what basis, never from resemblance alone, and checks whether you may reuse a photo before it goes into a book.
   > "Find old photos of Biała Podlaska's railway station before 1939." · "Here's the front and back of a studio portrait from my grandmother. When and where was it taken?"
@@ -41,6 +41,8 @@ Three smaller skills ship alongside it and use the same `findings.json`, so anyt
   python3 scripts/library_search.py search "Kowalski" --years 1900-1939
   python3 scripts/library_search.py libraries --region śląskie
   ```
+- **`nobility-research`** tests whether an ancestor was noble and which document says so. It starts from the acts you already have (was the man really titled *urodzony*, and whom else did that priest call so?), then checks the village, the armorials (Boniecki, Uruski, Niesiecki, with volume lookups and links), the legitimation lists of each partition and the archives that hold the files. It takes a family legend apart clause by clause and gives a plain verdict, including "nothing points to it". It covers the Polish-Lithuanian szlachta for now; other countries can be added.
+  > "Grandma said we were szlachta. Is it true?" · "Whose coat of arms is on this signet ring?"
 
 ## Automated access, robots.txt and site terms
 
@@ -64,7 +66,7 @@ In every approach, CAPTCHAs, bot checks, logins, paywalls and country blocks sti
 
 If your Claude asks for a `.zip`, download [genealogy-research.zip](https://github.com/tajchert/genealogy-research/releases/latest/download/genealogy-research.zip) instead. It's the same file.
 
-The side skills are separate uploads: [old-photo-search.skill](https://github.com/tajchert/genealogy-research/releases/latest/download/old-photo-search.skill) and [newspaper-archive-search.skill](https://github.com/tajchert/genealogy-research/releases/latest/download/newspaper-archive-search.skill) and [digital-library-search.skill](https://github.com/tajchert/genealogy-research/releases/latest/download/digital-library-search.skill) (`.zip` copies are attached to the release too).
+The side skills are separate uploads: [old-photo-search.skill](https://github.com/tajchert/genealogy-research/releases/latest/download/old-photo-search.skill) and [newspaper-archive-search.skill](https://github.com/tajchert/genealogy-research/releases/latest/download/newspaper-archive-search.skill) and [digital-library-search.skill](https://github.com/tajchert/genealogy-research/releases/latest/download/digital-library-search.skill) and [nobility-research.skill](https://github.com/tajchert/genealogy-research/releases/latest/download/nobility-research.skill) (`.zip` copies are attached to the release too).
 
 ### Claude Code, Cursor, Codex and other agents ([skills CLI](https://github.com/vercel-labs/skills))
 
@@ -72,7 +74,7 @@ The side skills are separate uploads: [old-photo-search.skill](https://github.co
 npx skills@latest add tajchert/genealogy-research
 ```
 
-This offers all four skills. The plugin below installs all four.
+This offers all five skills. The plugin below installs all five.
 
 ### Claude Code plugin marketplace
 
@@ -83,7 +85,7 @@ This offers all four skills. The plugin below installs all four.
 
 ### Manual
 
-Copy `skills/genealogy-research/` (and, if you want them, `skills/old-photo-search/`, `skills/newspaper-archive-search/` and `skills/digital-library-search/`) into your agent's skills folder, for example `~/.claude/skills/`.
+Copy `skills/genealogy-research/` (and, if you want them, `skills/old-photo-search/`, `skills/newspaper-archive-search/`, `skills/digital-library-search/` and `skills/nobility-research/`) into your agent's skills folder, for example `~/.claude/skills/`.
 
 **Works best with** a browser tool (Claude in Chrome, or computer use) so Claude can page through archive scans, and Python 3 for the bundled scripts. Both are optional: without a browser, Claude hands you links and reads the screenshots or PDFs you send back. Playwright (`pip install playwright && python -m playwright install chromium`) is optional too; it lets the side-skill runners search the browser-only portals such as NAC and periodika.lv.
 
@@ -172,6 +174,10 @@ skills/digital-library-search/
 ├── references/              # libraries by region, dLibra API, index and article APIs
 ├── assets/libraries.json    # the registry of Polish digital libraries
 └── scripts/                 # library_search.py, registry.py, dlibra_client.py, portals/
+
+skills/nobility-research/
+├── SKILL.md
+└── references/              # Poland-Lithuania: status words and law, armorials and databases, archives by partition
 ```
 
 ### Scripts

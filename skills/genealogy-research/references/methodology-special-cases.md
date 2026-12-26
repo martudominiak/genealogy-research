@@ -51,7 +51,7 @@ parents had been swapped with another's. Typical errors found:
 - **Noble-origin stories** (an ennobled ancestor, land granted long ago) are tested by status words in the acts
   (szlachetny/urodzony/nobilis vs sławetny/civis/мѣщанинъ), occupations and heraldic sources. A typical
   honest result is "cannot be confirmed; the acts show townspeople and artisans". That is absence of
-  evidence, not disproof: say so.
+  evidence, not disproof: say so. Full method and sources: skill `nobility-research`.
 - **Job and journey stories** (work in a distant province, a stint abroad) are tested by the occupation
   ladder in the children's acts (labourer → clerk → official), by gaps with no record, and by
   professional lists: railway and forestry yearbooks, officer and promotion lists, official gazettes,

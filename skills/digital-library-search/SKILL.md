@@ -1,6 +1,6 @@
 ---
 name: digital-library-search
-description: Search Polish digital libraries (biblioteki cyfrowe) for printed sources on family and local history - some 50 regional and university dLibra libraries at once, plus Polona, the FBC union index, CRISPA and Internet Archive copies. Finds old books, address and telephone books, calendars, clergy lists, school reports, armorials and maps, reads the scanned text of a hit and cites it. Use whenever the user mentions "biblioteka cyfrowa", dLibra, FBC, "stare książki", kalendarze, schematyzmy, herbarze, "księga adresowa", "spis abonentów", "sprawozdania szkolne" or a Polish digital library by name (Jagiellońska, Śląska, Mazowiecka, Podkarpacka…), pastes a link to one, asks which library holds something about a place, or wants a person or village looked up in old Polish books and directories, even if they never say "digital library".
+description: Search Polish digital libraries (biblioteki cyfrowe) for printed sources on family and local history - some 50 regional and university dLibra libraries at once, plus Polona, the FBC union index, CRISPA and Internet Archive copies. Finds old books, address and telephone books, calendars, clergy lists, school reports and maps, reads the scanned text of a hit and cites it. Use whenever the user mentions "biblioteka cyfrowa", dLibra, FBC, "stare książki", kalendarze, schematyzmy, "księga adresowa", "spis abonentów", "sprawozdania szkolne" or a Polish digital library by name (Jagiellońska, Śląska, Mazowiecka, Podkarpacka…), pastes a link to one, asks which library holds something about a place, or wants a person or village looked up in old Polish books and directories, even if they never say "digital library".
 ---
 
 # Digital library search
@@ -9,7 +9,7 @@ You find what printed and scanned sources in Polish digital libraries say about 
 page, and cite it. The work is a loop: **choose libraries → search → read the text → check the scan → cite → record
 (also what was not found and not searched) → next query.**
 
-<!-- routing: same text in all four skills (scripts/check-skills.py) -->
+<!-- routing: same text in every skill (scripts/check-skills.py) -->
 ## Which skill does what
 
 | The user wants | Skill |
@@ -18,12 +18,13 @@ page, and cite it. The work is a loop: **choose libraries → search → read th
 | A person or event in the press of any country: obituary, wedding, court or emigrant notice | `newspaper-archive-search` |
 | A book, address book, clergy list, school report or calendar from Poland; a named Polish digital library; a dLibra link | `digital-library-search` |
 | A picture: old view or postcard, family photo to date or identify, reuse rights | `old-photo-search` |
+| Whether a family was noble: szlachta, coat of arms, armorials (herbarze), legitimation, a noble-origin legend | `nobility-research` |
 
 - **Polish press**: `newspaper-archive-search` first (`--country pl`). It asks eight regional libraries; for the rest run
   `digital-library-search` with `search --name … --content newspapers --type newspaper --skip-libraries` and the ids
   `jagiellonska,sbc,pomorska_bc,baltycka_bc,podkarpacka_bc,kpbc,dbc_wroc,wielkopolska_bc` (in its output `jbc`, `sbc`,
   `pbc`, `bce`, `pbcrz`, `kpbc`, `dbc`, `wbc`; drop from the list any that did not answer). Never run both at once: they ask the same hosts.
-- **Hand over** the name and place forms, date window, `meta.automation` and what was already searched. All four skills
+- **Hand over** the name and place forms, date window, `meta.automation` and what was already searched. All skills
   share one `findings.json`.
 - **Skill not installed?** Do what this one can, give the user links for the rest, and say once that the missing skill
   is at github.com/tajchert/genealogy-research.

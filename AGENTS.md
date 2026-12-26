@@ -6,7 +6,8 @@
   `assets/` (browser JS helpers, templates).
 - Skills: `genealogy-research` (main: parish/civil records, findings.json, GEDCOM), `old-photo-search`
   (historical photos of people and places), `newspaper-archive-search` (digitised newspapers and periodicals), `digital-library-search` (Polish
-  digital libraries; registry in `assets/libraries.json`).
+  digital libraries; registry in `assets/libraries.json`), `nobility-research` (noble status and arms; text only, country detail
+  in `references/nobility-<country>-*.md`, so far Poland-Lithuania).
 - `docs/` — maintainer notes that no skill loads (scan-model benchmark).
 - `.claude-plugin/marketplace.json` — one plugin listing every skill.
 - `scripts/check-*.py`, `gen-tables.py` — consistency checks run by `check.sh` (tests in `scripts/tests/`); after changing an
@@ -30,8 +31,8 @@ claude plugin validate .       # manifest
 - Confidence labels: proven, almost_certain, probable, lead, user_tree, disproven.
 - Privacy: deceased people only; living people reduced to name/birth year/relationship in family
   outputs, omitted from public ones.
-- `description` in `SKILL.md`: at most 1024 characters, no `: `; triggers of the four skills must not overlap.
-- The "Which skill does what" block is the same in all four `SKILL.md` files (`scripts/check-skills.py`).
+- `description` in `SKILL.md`: at most 1024 characters, no `: `; triggers of the skills must not overlap.
+- The "Which skill does what" block is the same in every `SKILL.md` (`scripts/check-skills.py`).
 - What makes a fact Proven is defined once, in `genealogy-research/references/methodology.md`; other files point there.
 - Keep `SKILL.md` short; detail belongs in `references/`. Reference files over ~150 lines get a contents line.
 - Every site status note says when it was checked (e.g. "checked Dec 2026") and how it is reachable
