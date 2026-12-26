@@ -98,7 +98,8 @@ and town citizenship. Neutral: -ski name, signature, literacy, one godparent, a 
   Printed rolls: `nobility-poland-armorials.md`.
 - **Prussian partition**: homage lists and later Berlin confirmations, see `nobility-poland-archives.md`.
 - **Ennoblement, indygenat, adoption (before 1795)**: indygenat = recognition of foreign nobility, only by the Sejm from 1641
-  [11]. Plebeians could be ennobled only at a Sejm or in the army from 1587, confirmed by constitution from 1601 [12].
+  [11]. Plebeians could be ennobled only at a Sejm or in the army from 1578 [21] (Polish Wikipedia prints 1587
+  [12]), tightened in 1601 [12].
   Adoption into a coat of arms needed Sejm approval from 1578 and is said to be banned in 1616 [13] (tertiary sources; verify
   in Volumina Legum before citing). Check Volumina Legum and Metryka Koronna for any claimed grant.
 - **Converts (neofici)**: the Lithuanian Statute of 1588 made baptised Jews and their descendants noble; the Crown had no
@@ -146,8 +147,8 @@ and town citizenship. Neutral: -ski name, signature, literacy, one godparent, a 
 ## Testing a legend, and wording the result
 1. Split the story into claims (who, which arms, which village, what office, how lost, when). Record who told each.
 2. Prove the line backwards generation by generation first; status research starts at the oldest proven ancestor.
-3. For that person run the act test; then property (mortgage, leases), court books (grodzkie/ziemskie), legitimation files
-   and printed rolls, herbarze last. Write what record would refute each claim.
+3. For that person run the act test; then follow the workflow in `SKILL.md`: place, printed works as finding aids, legitimation
+   lists, then court and mortgage books and the file itself. Write what record would refute each claim.
 4. Log negatives with coverage. "Not legitimised" and "not in a herbarz" are not disproof.
 
 | Situation | English | Polish |
@@ -178,3 +179,4 @@ and town citizenship. Neutral: -ski name, signature, literacy, one godparent, a 
 18. Wilanów palace museum, "Herbarze i Liber chamorum": https://wilanow-palac.pl/pasaz-wiedzy/herbarze-i-liber-chamorum
 19. Gajl search manual: http://gajl.wielcy.pl/herby_info.php
 20. K. Mroczek, "Tytulatura w korespondencji staropolskiej", Pamiętnik Literacki 69/2 (1978), p. 127-148 (p. 129), script: https://bazhum.muzhp.pl/media/texts/pamietnik-literacki-czasopismo-kwartalne-poswiecone-historii-i-krytyce-literatury-polskiej/1978-tom-69-numer-2/pamietnik_literacki_czasopismo_kwartalne_poswiecone_historii_i_krytyce_literatury_polskiej-r1978-t69-n2-s127-148.pdf
+21. Annales UMCS sec. F 45 (1990), p. 355-363, quoting Volumina Legum II f. 971 (seen as a search extract only): https://bazhum.muzhp.pl/media/files/Annales_Universitatis_Mariae_Curie_Sklodowska_Sectio_F_Historia/Annales_Universitatis_Mariae_Curie_Sklodowska_Sectio_F_Historia-r1990-t45/Annales_Universitatis_Mariae_Curie_Sklodowska_Sectio_F_Historia-r1990-t45-s355-363/Annales_Universitatis_Mariae_Curie_Sklodowska_Sectio_F_Historia-r1990-t45-s355-363.pdf

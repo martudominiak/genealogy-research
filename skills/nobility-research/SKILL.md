@@ -44,6 +44,9 @@ A Polish family under Prussian, Austrian or Russian rule belongs in the first ro
 1. **Intake.** The claim in the user's words, who told it, the line it is about, objects (signet, seal, diploma, photo).
    Read `findings.json` if there is one: people, `log` negatives, `meta.automation` (if missing, ask once: `strict`,
    `explicit` = default, or `ignore`, as in the other skills).
+   **Only a surname and a legend, or a line that stops after about 1850?** Say so and trace the line first with
+   `genealogy-research`, collecting titles and village parts on the way. Until then do step 5 and a village search only: a
+   common surname looked up in armorials gives namesakes, not ancestors.
 2. **Split the legend into clauses** (who, which arms, which village, which office, how it was lost, when) and check which
    line each one fits. Legends drift: a story told about one surname often belongs to another line or to a namesake.
    "Owned the manor" is often a steward, tenant or manor servant.
@@ -67,9 +70,9 @@ remains (usually court books) and what it would cost in effort. Don't keep widen
 Compare given name, both parents' names, birth year, parish or village, spouse, and status in acts. One conflict (wife's
 name, age, literacy or signature, occupation) has to be explained before you go on.
 - Name and arms only → `lead`.
-- Name, village and period fit → `probable`, if no other man of that name lived there.
-- Both parents, birth year and parish fit, and the acts give a noble title → up to `almost_certain`, while only the
-  compilation was seen.
+- Name, village and period fit → still `lead`; note whether another man of that name lived there.
+- Both parents, birth year and parish fit, and the acts give a noble title → `probable` while only the compilation was
+  seen; `almost_certain` once the document it cites, or a second independent record, was read and agrees.
 - `proven` needs the documents themselves (`methodology.md` → When a fact is Proven): one that states or confirms the
   status, and acts that join that person to the line.
 
@@ -83,8 +86,8 @@ village forms and the known negatives. Re-read every scan that carries the verdi
 | Verdict | When | `confidence` |
 |---|---|---|
 | Noble, documented | Confirmation, court entry or grant names the person, and the line to them is proven | `proven` |
-| Probably (petty) nobility | Selective titles in several acts by different clerks, a share in a noble village, a matching compilation | `almost_certain` or `probable` |
-| Possible, unproven | Only a surname, village, legend or single title | `lead` |
+| Probably (petty) nobility | Selective titles in several acts by different clerks, a share in a noble village, a matching compilation | `probable`; `almost_certain` only as in the identity test |
+| Possible, unproven | Only a surname, village or single title (the legend itself is `user_tree`) | `lead` |
 | Nothing points to it | Sources searched and acts show peasants or townspeople; name what remains unchecked | no fact; `log` |
 | Refuted | A clause contradicts records (wrong person, wrong date, someone else's arms) | `disproven` |
 
@@ -99,7 +102,7 @@ Give the verdict per line and period, never for a surname. Ready sentences in En
 - Quoting OCR: old prints misread headwords, so check neighbouring entries and the image.
 - Treating a tree site's "herbu X", a purchased certificate or a DNA match as evidence of status.
 - Searching one spelling: use the stem, plural headwords (KOWALSCY), bynames and Russian or Latin forms.
-- Stopping at an index hit: a case filed is not a case won.
+- Stopping at an index hit: it names a person or a case, so find the file, a printed list or a second record.
 - Promising a file: many were destroyed. Check survival first.
 
 ## Recording in findings.json
@@ -150,5 +153,6 @@ Checks for you: <exact URL> - look for <...>
 ## Adding a country
 
 Write `references/nobility-<country>-status.md`, `-armorials.md` and `-archives.md` (fewer if short) on the Polish pattern,
-add a row to the country table, and keep this file free of country detail. Every source gets a check date and how it can be
+add a row to the country table, and keep country detail there. Here only the table row and short examples may be
+country-specific. Every source gets a check date and how it can be
 reached; say what was not checked.

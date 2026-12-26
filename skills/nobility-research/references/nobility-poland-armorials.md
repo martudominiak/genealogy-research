@@ -138,7 +138,7 @@ and digits (Niesiecki K can read as H). Cite the printed page number, not n.
 - Kingdom: Spis 1851 → Sęczys (both works) → the file. Absence does not mean not noble: proof was costly and many never
   applied.
 - AGAD Heroldia fonds 219, inventory `https://agad.gov.pl/inwentarze/hero219x.xml` (script): 26 units left, most files
-  burned in 1944; unit 18 is an alphabetical index of the lost cases, in Russian alphabet order.
+  burned in 1944; unit 18 is an alphabetical index to the lost files (persons legitimised, says AGAD), in Russian alphabet order.
 - Refused or deprived, **Warsaw gubernia only**: `https://www.agad.gov.pl/niewylegitymowani/niewylegitymowani.html` (script;
   lists `nname.xml` = proof insufficient, `name.xml` = nobility lost by sentence; source fonds 423, units 269-274).
 
@@ -155,4 +155,4 @@ and digits (Niesiecki K can read as H). Cite the printed page number, not n.
 | *Miesięcznik Heraldyczny* (1908-39) | articles and corrections to armorials; runs split across digital libraries (Radom, UMCS, WBC) | browser |
 
 For a title, office or village claim, prefer a dated office list or court entry over any armorial or compiled tree. Tree
-sites (sejm-wielki, wielcy) give `user_tree`-level leads until a cited document is seen.
+sites (sejm-wielki, wielcy) give `lead`-level facts until a cited document is seen.

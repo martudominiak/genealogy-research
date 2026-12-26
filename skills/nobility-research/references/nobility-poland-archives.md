@@ -23,9 +23,9 @@ Prussian partition · taken lands · before 1795 · property sources · legitima
 
 No file does not mean "not noble": many never applied or lacked papers, and much burned.
 
-Kingdom criteria [H]: male-line
-ancestor owned a whole village in full ownership before 1775 (or 1795), or was poseł, senator, crown dignitary or holder of
-the White Eagle / St Stanisław before 1795, or a Polish officer (captain up); 1839 moved the village date to 1795 and
+Kingdom criteria [H]: a male-line ancestor owned a whole village in full ownership before 1775, or was poseł, senator, crown dignitary or holder of
+the White Eagle / St Stanisław before 1795, or the applicant was a Polish officer (captain up) who served before 1831 and
+took no part in the November Uprising; 1839 moved the village date to 1795 and
 admitted land offices. A village part was not enough.
 [H] https://agad.gov.pl/inwentarze/hero219x.xml · [K] https://api.sejm.gov.pl/eli/acts/DU/1921/267/text.pdf (both [script])
 [N] M. Nowak, "Legitymacje szlachectwa na ziemiach polskich pod zaborami", SDPPiP 26 (2023) [script]
@@ -42,7 +42,7 @@ admitted land offices. A village part was not enough.
 | Galicia (from 1772) | Magnates' Commission, courts, Estates | Lviv TsDIAL (fond 165 = Krajowyi komitet) | partly, not checked |
 | West Galicia 1795-1809 | Austrian commission 1801-05 | burned 1944; extracts, herbarz summaries | few |
 | Prussian partition | homage; later Berlin (Heroldsamt 1855) | GStA PK Berlin, printed lists | partly |
-| Vilnius, Kaunas gov. | deputation, then Heraldry Dept | LVIA f.391 (Vilnius marshal), f.708 (Kaunas marshal) | not checked |
+| Vilnius, Kaunas gov. | deputation, then Heraldry Dept | LVIA f.391 (Vilnius nobility: elections, lists), f.708 (Kaunas nobility); official fonds names not checked | not checked |
 | Belarus governorates | same | NIAB Minsk and Grodno, see below | not checked |
 | Volhynia, Podolia, Kyiv gov. | same | DAZhO 146, DAKhmO 230, DAKO 782, TsDIAK 481 | few files |
 | Any, second copy/appeal | Heraldry Department of the Senate | RGIA St Petersburg fond 1343 | not checked |
@@ -62,8 +62,9 @@ admitted land offices. A village part was not enough.
   http://www.origo-gen.pl/pdf/2019_Varia_Genealogica_Akta_Heroldii_Krolestwa_Polskiego.pdf
 
 ## AGAD 219 unit 18: the Russian index
-Alphabetical index of Heroldia cases 1836-1867 by archivist Chojnacki, 216 scans [script]. It indexes files that no longer
-exist: a hit proves a case was filed, not that it succeeded.
+Alphabetical index of Heroldia cases 1836-1867 by archivist Chojnacki, 216 scans [script]. The files no
+longer exist. AGAD describes it as an index of persons legitimised by the Heroldia; the Russian title says only "index to the
+files". Treat a hit as a strong lead that nobility was confirmed, and check it in Spis 1851 and Sęczys.
 http://agadd2.home.net.pl/metrykalia/219/sygn.%2018/indeks.htm · images: .../sygn.%2018/images/1_219_0_0_18_NNNN.jpg
 - Pages are photographed sideways (rotate 90 degrees). Each row: surname in Russian, the same name in Polish spelling, then
   five number columns: 1836-1848, 1849-1851, 1852-1854, 1855, 1856-1867. No legend seen; meaning of the numbers and of the
@@ -100,6 +101,9 @@ http://agadd2.home.net.pl/metrykalia/219/sygn.%2018/indeks.htm · images: .../sy
   https://adelsquellen.de/adelsforschung/huld.htm (private site). Żernicki, General-Verzeichniss:
   https://kpbc.umk.pl/dlibra/publication/20778 [script]
 - South Prussia 1793: homage (Huldigung) files in GStA PK I. HA Rep. 7 C; no published list of nobles confirmed.
+- New East Prussia 1795-1807 (Płock and Białystok departments, so also Łomża; dense petty nobility): GStA PK I. HA Rep. 7 A
+  covers the taking of possession, e.g. Nr. 7 (1796), homage of vassals of Tatar origin (catalogue entry via
+  deutsche-digitale-bibliothek.de). A full list of nobles was not found; also ask AP Białystok.
 - Berlin ennoblements and confirmations: GStA PK I. HA Rep. 176 Heroldsamt; search archivportal-d.de or ask the archive.
 - Print: Handbuch des Preussischen Adels (2 vols, Berlin 1892-93). No official list of those confirmed [N].
 - Duchy of Poznań after 1815: no separate confirming authority or list was established in this check.
@@ -150,4 +154,4 @@ They show ownership, not confirmation. Method, not individually checked unless c
 
 ## Not checked
 Fonds contents behind bot walls or 403; TsDIAL numbers beyond 165; scan coverage of LVIA, NIAB, RGIA; AGAD kwerenda fees;
-Poznań 1815-1918; meaning of the index numbers; whether Austrian central copies of West Galicia cases exist.
+Poznań 1815-1918; noble lists for New East Prussia; meaning of the index numbers; whether Austrian central copies of West Galicia cases exist.
