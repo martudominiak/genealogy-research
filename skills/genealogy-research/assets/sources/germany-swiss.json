@@ -1407,5 +1407,63 @@
   "access_note": "On the check date the database frame (fileadmin/db_query/) asked for an HTTP sign-in ('Gesicherter Bereich') in the browser and returned 401 to scripts; not bypassed. The text pages are open. die-maus-bremen.de redirects to .info.",
   "poland_tip": "Many Polish emigrants and migrants passed through Bremen; death entries name birthplaces.",
   "checked": "2026-12"
+ },
+ {
+  "id": "de-agoff",
+  "name": "AGoFF: Arbeitsgemeinschaft ostdeutscher Familienforscher",
+  "url": "https://agoff.de/",
+  "countries": [
+   "DE",
+   "PL"
+  ],
+  "types": [
+   "directory",
+   "finding-aid"
+  ],
+  "content": "index",
+  "coverage": "Eastern German and Polish-German research guides, surname register (https://agoff.de/?p=15622), and AGAD CWW 1/190/0 Kirchengeld indexes (e.g. https://agoff.de/?p=29790).",
+  "login": "partial",
+  "automation": "http",
+  "status": "verified",
+  "checked": "2026-12",
+  "recipe": "GET /?s={surname} to search open descriptions, guides, and surname listings. Surname register is at https://agoff.de/?p=15622; Congress Poland church-tax (Kirchengeld) guide at https://agoff.de/?p=29790. Member login is needed for individual extracts.",
+  "query": {
+   "url": "https://agoff.de/?s={surname}"
+  },
+  "response": "HTML WordPress search results with <h2 class=\"entry-title\"> links.",
+  "test": {
+   "vars": {
+    "surname": "Kowalski"
+   },
+   "expect": "<h2 class=\"entry-title\">"
+  },
+  "access_note": "Open descriptions, surname index, and AGAD CWW 1/190/0 guides returned HTTP 200 without login (checked Dec 2026); member login required for individual extracts.",
+  "robots": "robots.txt allows /, disallows /cgi-bin, /wp-admin, /wp-includes, /wp-content (checked 2026-12)",
+  "poland_tip": "Indexes exact AGAD CWW 1/190/0 (pl-agad-cww) signatures and page numbers for Congress Poland Lutheran parishes."
+ },
+ {
+  "id": "de-vffow",
+  "name": "VFFOW person register (Verein für Familienforschung in Ost- und Westpreußen)",
+  "url": "https://register.vffow.org/",
+  "countries": [
+   "DE",
+   "PL"
+  ],
+  "types": [
+   "directory",
+   "birth",
+   "marriage",
+   "death"
+  ],
+  "content": "index",
+  "coverage": "Free person index to VFFOW publications, incl. Kartei Quassowski and East/West Prussian Bürgerbücher (e.g. Johannisburg 1693-1776); full publications are paid.",
+  "login": "partial",
+  "automation": "browser",
+  "status": "unverified",
+  "checked": "2026-12",
+  "recipe": "Open https://register.vffow.org/ (or registersuche/index.html) in a browser and search the surname in the JavaScript search box. Full publications require purchase or membership.",
+  "access_note": "The search page uses client-side JS (./classes/fts/rest/suggest/); raw HTML returned no hits for a scripted GET (checked Dec 2026). Free person index; full publications paid.",
+  "robots": "robots.txt allows /, disallows /apg-_alte-folge_/ (checked 2026-12)",
+  "poland_tip": "Check here for Masurian and East Prussian towns missing from Archion (e.g. Johannisburg/Pisz)."
  }
 ]

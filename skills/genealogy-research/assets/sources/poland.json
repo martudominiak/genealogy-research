@@ -642,5 +642,38 @@
   "checked": "2026-12",
   "recipe": "Run record_access.py first. The user applies on gov.pl ('Uzyskaj odpis aktu stanu cywilnego') or at any USC; pre-war eastern books at Archiwum Akt Zabuzanskich (Warsaw). Draft the request, never submit it.",
   "limits": "Full copies only to the person, spouse, ascendants, descendants, siblings or someone with a legal interest."
+ },
+ {
+  "id": "pl-agad-cww",
+  "name": "AGAD Centralne Władze Wyznaniowe (1/190/0)",
+  "url": "https://www.agad.gov.pl/inwentarze/cww190x.xml",
+  "countries": [
+   "PL"
+  ],
+  "types": [
+   "directory",
+   "finding-aid"
+  ],
+  "content": "scans",
+  "coverage": "Lutheran and non-Catholic parish church-tax lists (Kirchengeld / składki), budgets, and correspondence across Congress Poland (AGAD fonds 1/190/0).",
+  "login": "none",
+  "automation": "http",
+  "status": "verified",
+  "checked": "2026-12",
+  "recipe": "Find the unit signature in the inventory XML (cww190x.xml, e.g. PL_1_190_0001), then open the scan gallery at http://agadd2.home.net.pl/metrykalia/190/PL_1_190_<sygn>/ (no login, no CAPTCHA, space requests 1-2 s apart). Use AGoFF (de-agoff) guides for parish Kirchengeld signatures and page numbers.",
+  "query": {
+   "url": "https://www.agad.gov.pl/inwentarze/cww190x.xml"
+  },
+  "response": "HTML/XML inventory listing unit signatures (PL_1_190_<sygn>), dates, and descriptions.",
+  "test": {
+   "vars": {},
+   "expect": "PL_1_190_",
+   "control": false
+  },
+  "access_note": "Inventory XML and individual galleries (e.g. http://agadd2.home.net.pl/metrykalia/190/PL_1_190_0001/) returned HTTP 200 without login or CAPTCHA (checked Dec 2026). The parent directory /metrykalia/190/ returns HTTP 403.",
+  "robots": "robots.txt disallows only /wp-admin (checked 2026-12)",
+  "tricks": [
+   "Especially valuable where Congress Poland Lutheran parish registers were destroyed (e.g. Węgrów)."
+  ]
  }
 ]

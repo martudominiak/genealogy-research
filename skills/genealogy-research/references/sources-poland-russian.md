@@ -45,3 +45,12 @@ National sources: `sources-poland.md`. Reading the acts: `reading-polish.md` (to
   not on metryki.genealodzy.pl.
 - **Łódź region**: Gałków Duży and Brzeziny (1909 checked) on metryki.genealodzy.pl, not szukajwarchiwach;
   Skierniewice 1930s marriages not online.
+- **Congress Poland Lutheran parishes** (especially where parish registers were lost, e.g. Węgrów):
+  **AGAD CWW 1/190/0** (`pl-agad-cww`: `agad.gov.pl/inwentarze/cww190x.xml` + open HTTP scan galleries
+  `agadd2.home.net.pl/metrykalia/190/PL_1_190_<sygn>/`, checked Dec 2026) holds church-tax lists
+  (*Kirchengeld* / *składki*), budgets, and correspondence; **AGoFF** (`de-agoff`, `agoff.de`) indexes
+  exact signatures and page numbers.
+- **New East Prussia (1795–1807)**: artisan settlement files are in AGAD `1/170/0/6` (volume list at
+  `germansfromlithuania.org/primary-research-eighteenth-century`, open HTTP, checked Dec 2026).
+- **Łomża św. Michała RC** (`id775` on metryki.genealodzy.pl): `id775-sy1826d-kt1` (birth index 1826–1844)
+  covers villages only, not Łomża town.
