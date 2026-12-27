@@ -27,7 +27,7 @@ PORTAL = {
     "id": "nlr", "name": "NLR catalogue (Russian National Library, Primo)", "kinds": ["newspaper"],
     "regions": ["ru", "pl", "ua", "by", "lt", "lv", "ee"], "needs": "api", "key_env": None,
     "about": "St Petersburg catalogue: which titles and years exist, call numbers",
-    "status": "checked Dec 2026: open JSON API with anonymous guest token, 0.3-1 s; catalogue records only (no OCR)",
+    "status": "checked Dec 2026: open JSON API with anonymous guest token, 0.3-1 s; returns records without page text, but the search also matches text inside some digitised books",
     "manual_url": SITE + "/primo-explore/search?query=any,contains,{q}&tab=default_tab&search_scope=default_scope"
                          "&vid=" + VID + "&lang=ru_RU",
     "syntax": {"or": "OR", "wildcard": "*", "phrase": True, "max_terms": 4},

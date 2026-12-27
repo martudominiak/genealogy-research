@@ -210,7 +210,7 @@ Link("gb_welsh", "Welsh Newspapers (National Library of Wales)", "gb",
 # Award, loss and personnel records of 20th-century wars; contents not verified from here. The last_name= pattern is
 # from the site's public form and could not be verified (the host does not answer).
 Link("gwar", "GWAR / gwar.mil.ru (Ministry of Defence archive database)", "ru pl by ua",
-     "checked Dec 2026: TLS handshake stalls from outside Russia (geoblock); open in your own browser",
+     "checked Dec 2026: certificate not trusted by ordinary browsers; reported to open only in Yandex Browser",
      "https://gwar.mil.ru/heroes/?last_name={q}", "manual portal (geoblock: no TLS handshake)", param="last_name",
      about="Russian army award, loss and personnel records")
 

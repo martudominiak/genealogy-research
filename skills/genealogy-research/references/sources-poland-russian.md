@@ -2,6 +2,7 @@
 
 Contents: by voivodeship · administrative units and record systems · availability notes. Status checked December 2026.
 National sources: `sources-poland.md`. Reading the acts: `reading-polish.md` (to 1867), `reading-russian.md` (1868–1917).
+Men conscripted into the Russian army, and officers: `sources-russia-military.md`.
 
 ## By voivodeship
 

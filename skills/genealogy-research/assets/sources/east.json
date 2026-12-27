@@ -1574,5 +1574,289 @@
   "limits": "Surname distribution only: an origin heuristic, not a person search.",
   "robots": "robots.txt does not disallow /karta/ (it bans /kartafiles/ and other folders) (checked 2026-12)",
   "access_note": "Cossack registers and censuses are named in the surname page's own description (seen Dec 2026)."
+ },
+ {
+  "id": "ru-svrt-1914",
+  "name": "SVRT: people of the First World War (Russian army)",
+  "url": "https://1914.svrt.ru/",
+  "countries": [
+   "RU",
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "types": [
+   "military",
+   "death"
+  ],
+  "content": "index",
+  "coverage": "1.34M entries (Dec 2026), mainly loss lists of lower ranks 1914-1917, plus St George crosses and the journal Razvedchik: rank, religion, marital status, governorate, county, gmina or village. Incomplete.",
+  "login": "none",
+  "automation": "http",
+  "status": "verified",
+  "checked": "2026-12",
+  "recipe": "GET /?surname=<modern Russian Cyrillic>; add name or place. Each row links to the page of the printed list.",
+  "query": {
+   "url": "https://1914.svrt.ru/?surname={surname}[[&name={given}]][[&place={place}]]&pg={page}",
+   "defaults": {
+    "page": "1"
+   },
+   "page_size": 20
+  },
+  "filters": [
+   {
+    "param": "name=Адам",
+    "does": "given name; Ковальский 371 -> 4"
+   },
+   {
+    "param": "place=Белжице",
+    "does": "gmina or village; works without a surname (48 men)"
+   }
+  ],
+  "wildcards": "Trailing * works (Ковальск*); ? does not. Without * the match is exact.",
+  "paging": "pg=N, 20 per page (page= is ignored)",
+  "response": "HTML list; 'Найдена 371 запись' gives the count.",
+  "tricks": [
+   "Congress Poland is missing from the province menu: use place.",
+   "Modern spelling only (Ковальский, not Ковальскій).",
+   "/extsearch.php adds rank, religion, event and date fields."
+  ],
+  "poland_tip": "Names the home gmina of men conscripted from Congress Poland. Guide: sources-russia-military.md.",
+  "robots": "No robots.txt (404) on 1914.svrt.ru; svrt.ru asks for Crawl-delay: 2 (checked 2026-12)",
+  "test": {
+   "vars": {
+    "surname": "Ковальский"
+   },
+   "expect": "Найден\\S*\\s+[1-9]"
+  }
+ },
+ {
+  "id": "ru-nlr-seniority",
+  "name": "National Library of Russia: officer seniority lists (Список по старшинству)",
+  "url": "https://vivaldi.nlr.ru/bv000020391/details",
+  "countries": [
+   "RU",
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "types": [
+   "military",
+   "directory"
+  ],
+  "content": "index+scans",
+  "coverage": "Printed yearly lists of Russian officers; scanned volumes found for captains 1897-1905, lieutenant colonels 1906-1910, colonels 1912-1913: birth date, religion, schools, promotions, posts, campaigns, orders.",
+  "login": "none",
+  "automation": "api",
+  "status": "verified",
+  "checked": "2026-12",
+  "recipe": "Search inside one volume, then open /<id>/page/<scan>/image/1000. The query uses colonels of 1912; swap the id for another rank or year.",
+  "query": {
+   "url": "https://vivaldi.nlr.ru/bv000020391/search?query={surname}"
+  },
+  "wildcards": "None documented; the scanned text has errors, so also try a stem.",
+  "response": "JSON list of {Page, Text}; Page is the scan number; [] = no hit.",
+  "tricks": [
+   "Old spelling with final ъ: Довборъ finds him, Довбор does not.",
+   "First hit is often the index, a later one the entry.",
+   "Volume ids by rank and year: sources-russia-military.md."
+  ],
+  "poland_tip": "Best single source for a Polish officer in the Russian army.",
+  "robots": "Disallows /view, /open, /text and /snippet; /search and /page/<n>/image are allowed (checked 2026-12)",
+  "test": {
+   "vars": {
+    "surname": "Довборъ"
+   },
+   "expect": "\"Page\":856"
+  }
+ },
+ {
+  "id": "ru-ria1914",
+  "name": "Officers of the Russian Imperial Army (ria1914.info)",
+  "url": "https://ria1914.info/",
+  "countries": [
+   "RU",
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "types": [
+   "military"
+  ],
+  "content": "index+scans",
+  "coverage": "107,000 personal cards and 60,000 photographs (Dec 2026) of officers 1900-1917, regiment and school rosters, typed-up orders.",
+  "login": "none",
+  "automation": "browser",
+  "status": "verified",
+  "checked": "2026-12",
+  "recipe": "In a browser: /index.php?search=<Фамилия Имя>&fulltext=1; open the personal card, then the sources it cites.",
+  "query": {
+   "url": "https://ria1914.info/index.php?search={surname}[[+{given}]]&fulltext=1"
+  },
+  "access_note": "Scripts get HTTP 202 with a JavaScript check; an ordinary browser opens it.",
+  "tricks": [
+   "Modern spelling.",
+   "Dates before 1918 are Old Style.",
+   "Links to gwar.mil.ru open only in Yandex Browser, says the site."
+  ],
+  "limits": "A volunteer compilation: confirm in the cited list or order.",
+  "robots": "No rules for User-agent: * (checked 2026-12)"
+ },
+ {
+  "id": "ru-rusgeneral",
+  "name": "Generals of the Russian Empire (rusgeneral.ru)",
+  "url": "http://rusgeneral.ru/",
+  "countries": [
+   "RU",
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "types": [
+   "military"
+  ],
+  "content": "index",
+  "coverage": "Biographies of army and navy generals: birth, religion, schools, promotions, orders, each with a source code.",
+  "login": "none",
+  "automation": "http",
+  "status": "partial",
+  "checked": "2026-12",
+  "recipe": "Open the letter index and follow the name; no search URL is known.",
+  "access_note": "Personal pages opened by script; the letter pages were not parsed reliably (Dec 2026).",
+  "limits": "Family, death and burial fields are often empty."
+ },
+ {
+  "id": "ru-gwar",
+  "name": "In Memory of the Heroes of the Great War 1914-1918 (gwar.mil.ru)",
+  "url": "https://gwar.mil.ru/",
+  "countries": [
+   "RU",
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "types": [
+   "military",
+   "death"
+  ],
+  "content": "index+scans",
+  "coverage": "Ministry of Defence: loss cards, awards and documents of the Russian army 1914-1918.",
+  "login": "none",
+  "automation": "manual",
+  "status": "blocked",
+  "checked": "2026-12",
+  "recipe": "User opens https://gwar.mil.ru/heroes/?last_name=<Cyrillic>.",
+  "access_note": "Certificate not trusted by ordinary browsers or curl (Dec 2026); ria1914.info says it opens only in Yandex Browser. Do not switch off certificate checks.",
+  "poland_tip": "Try ru-svrt-1914 first: it is open and indexes the same kind of loss lists."
+ },
+ {
+  "id": "ru-yandex-archive",
+  "name": "Yandex Archive (Поиск по архивам)",
+  "url": "https://yandex.ru/archive",
+  "countries": [
+   "RU",
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "types": [
+   "birth",
+   "marriage",
+   "death",
+   "military",
+   "directory"
+  ],
+  "content": "index+scans",
+  "coverage": "Machine-read text of Russian registers, periodicals (incl. Русский инвалид) and address books.",
+  "login": "partial",
+  "automation": "http",
+  "status": "verified",
+  "checked": "2026-12",
+  "recipe": "GET /archive/search with index=archive, mass_media or books; search all three.",
+  "query": {
+   "url": "https://yandex.ru/archive/search?text={surname}[[+{given}]]&index=mass_media&pageNum={page}",
+   "defaults": {
+    "page": "1"
+   }
+  },
+  "filters": [
+   {
+    "param": "index=archive|mass_media|books",
+    "does": "registers | periodicals | reference books"
+   }
+  ],
+  "wildcards": "Inflected and old-spelling forms are matched; several words = AND.",
+  "paging": "pageNum=N",
+  "response": "HTML with JSON in __NEXT_DATA__: totalDocs, items[].snippet.",
+  "tricks": [
+   "Add a word from the snippet to the query to read further along the page."
+  ],
+  "access_note": "Search and snippets are open; page scans need a Yandex login (user).",
+  "robots": "Search path not disallowed for User-agent: * (checked 2026-12); /archive/api/image.jpg is",
+  "test": {
+   "vars": {
+    "surname": "Ковальский"
+   },
+   "expect": "\"totalDocs\":[1-9]"
+  }
+ },
+ {
+  "id": "ru-shpl",
+  "name": "State Public Historical Library, open library (ГПИБ, elib.shpl.ru)",
+  "url": "http://elib.shpl.ru/",
+  "countries": [
+   "RU",
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "types": [
+   "military",
+   "directory"
+  ],
+  "content": "index+scans",
+  "coverage": "Military orders 1914-1917, 19th-century seniority lists, Moscow address books, with text search.",
+  "login": "none",
+  "automation": "manual",
+  "status": "partial",
+  "checked": "2026-12",
+  "recipe": "User opens /ru/nodes/search?query=\"<name>\"&per_page=50.",
+  "tricks": [
+   "A space means OR: use quotes.",
+   "Search with and without the old final ъ."
+  ],
+  "robots": "Disallow: /ru/nodes/search* (checked 2026-12), so searching is for the user."
+ },
+ {
+  "id": "ru-rgvia",
+  "name": "Russian State Military History Archive (РГВИА)",
+  "url": "https://rgvia.com/",
+  "countries": [
+   "RU",
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "types": [
+   "military",
+   "finding-aid"
+  ],
+  "content": "finding-aid",
+  "coverage": "Service records of Imperial officers (fond 409, reported; fond 489 earlier rolls); online database of 18th-century officer lists.",
+  "login": "none",
+  "automation": "manual",
+  "status": "partial",
+  "checked": "2026-12",
+  "recipe": "Browse https://rgvia.com/nsa/officer_lists; service files by paid request: https://rgvia.com/thematic-request.",
+  "access_note": "rgvia.com opens from Poland; the old rgvarchive.ru and the inventories at online.archives.ru timed out (Dec 2026).",
+  "limits": "Payment and post from abroad not tested."
  }
 ]

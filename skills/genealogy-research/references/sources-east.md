@@ -140,6 +140,7 @@ Search first: `ru-openlist`, `ua-reabit`, `ru-obd`, `ru-pamyat-naroda`, `ru-cgam
   railwaymen and workers in Moscow married there — baptism margin notes often point here. Glavarkhiv
   Moscow's portal "Моя семья" has about 100 Moscow Catholic and Lutheran registers online; it may not open
   from Poland.
+- **Imperial army to 1917** (officer lists, WWI losses, service files): `sources-russia-military.md`.
 - **Pamyat Naroda** (pamyat-naroda.ru) and **OBD Memorial** (obd-memorial.ru): Red Army losses, awards, POW
   cards — for men from Kresy mobilised 1939–45. May be slow or blocked from the EU.
 - `ru-openlist`: MediaWiki text search is off; use `list=prefixsearch` with "Фамилия Имя", then read the

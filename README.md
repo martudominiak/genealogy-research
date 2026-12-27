@@ -133,6 +133,7 @@ skills/genealogy-research/
 │   ├── sources-poland-<partition>.md  # russian, prussian (with Upper Silesia), galicia
 │   ├── sources-20th-century.md        # post-1900, resettlement, USC requests, cemeteries
 │   ├── sources-poland-military.md     # WBH/CAW: soldiers, officers, decorations, card index
+│   ├── sources-russia-military.md     # Russian Imperial army to 1917: officers, WWI losses
 │   ├── sources-east.md                # Ukraine, Belarus, Baltics, Russia, Jewish lines
 │   ├── sources-germany.md             # Germany and Switzerland
 │   ├── sources-habsburg.md            # Czech lands, Austria, Slovakia, Hungary

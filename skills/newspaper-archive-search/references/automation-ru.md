@@ -17,10 +17,10 @@ Checked Dec 2026. `text`: `--fetch-text` works.
 | id | needs | what works | text |
 |---|---|---|---|
 | `nekrasovka` | api | Moscow library: Russian and Soviet papers, journals, books 1564-2017; open JSON API, 0.3-1.5 s, OCR full text per page (no snippet); fetch_text works | yes |
-| `nlr` | api | St Petersburg catalogue: which titles and years exist, call numbers; open JSON API with anonymous guest token, 0.3-1 s; catalogue records only (no OCR) | - |
+| `nlr` | api | St Petersburg catalogue: which titles and years exist, call numbers; open JSON API with anonymous guest token, 0.3-1 s; returns records without page text, but the search also matches text inside some digitised books | - |
 | `prlib` | manual | Russian official and regional prints; search sits behind a JS 'security check' page (challenge-ru.html) | - |
 | `rusneb` | manual | Russian national digital library; 403 'turn off your VPN' geoblock page for scripts | - |
-| `gwar` | manual | Russian army award, loss and personnel records; TLS handshake stalls from outside Russia (geoblock) | - |
+| `gwar` | manual | Russian army award, loss and personnel records; certificate not trusted by ordinary browsers; reported to open only in Yandex Browser | - |
 <!-- /table -->
 
 The prlib and gwar URL patterns could not be verified from here (the sites are walled); rusneb's is the
@@ -100,10 +100,11 @@ variants; try the Polish form too.
   Dec 2026). The user searches it themselves; there is no adapter.
 - **OBD Memorial** (obd-memorial.ru): the same record families as Pamyat Naroda. The home page loads; the search URL
   pattern was not verified. No adapter; the user searches by name, birth year and place.
-- `gwar` above is the Ministry of Defence's own database and is geoblocked.
+- `gwar` above is the Ministry of Defence's own WWI database (certificate not trusted by ordinary browsers). For the Imperial army use the
+  main skill's `sources-russia-military.md` first: an open WWI database and officer lists.
 - Search these with the Russian (Cyrillic) spelling of the name, and try several transliterations.
 
 ## Walls met
 
-prlib: JavaScript security check (`/challenge-ru.html`). rusneb: 403 geoblock page. gwar: TLS stall (geoblock).
+prlib: JavaScript security check (`/challenge-ru.html`). rusneb: 403 geoblock page. gwar: certificate from an authority browsers do not trust.
 pamyat-naroda: 403. All reported as manual links. nekrasovka and nlr need no key or login.

@@ -101,5 +101,6 @@ An index entry or card is derivative. It gives a lead or supports a date; the la
 
 - Officers: Rocznik Oficerski 1923, 1924, 1928, 1932 (seniority, unit; digital libraries). Decorations: Dziennik Personalny MSWojsk, Monitor Polski.
 - Legionnaires: Piłsudski Museum list (parents, residence, unit). Biographies citing CAW numbers: zolnierze-niepodleglosci.pl.
+- Earlier service in the Russian army: `sources-russia-military.md`.
 - Dead of 1918-1920: straty.genealodzy.pl. Prisoners and deportees: `sources-east.md`.
 - MyHeritage's "Poland, Military Personnel" index looks similar (source not confirmed; user only). A hit there: repeat the search here.
