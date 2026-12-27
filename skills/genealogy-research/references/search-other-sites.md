@@ -1,6 +1,6 @@
 # Search recipes for other sites
 
-Contents: tool routing · 20th-century databases · Archion, Matricula and other portals · MyHeritage photos · sources with APIs.
+Contents: tool routing · 20th-century databases · Archion, Matricula and other portals · MyHeritage · sources with APIs.
 
 Read when a search goes beyond the core sites in `search-recipes.md` (its automation modes, politeness and logging rules
 apply here too). Status from real sessions, December 2026.
@@ -23,7 +23,8 @@ for maps), no archive or genealogy site did.
 | grobonet (grave finders) | catalogue | ✓ | CAPTCHA after bursts | `record_sources.py --show pl-grobonet`; towns also at e.g. `siedlce.grobonet.com/wyszukiwarka/wyniki?name=` |
 | BillionGraves / Find a Grave | ✗ (robots names Claude-User) | only in `ignore` mode | ✓ link | |
 | bazhum.muzhp.pl, repozytorium.uwb.edu.pl | ✓ PDFs | | | Local history articles |
-| MyHeritage, Geni, moikrewni, forebears | ✗ bot wall | ✓ partly | | Leads only |
+| MyHeritage | ✗ | ✗ terms ban AI tools | ✓ | Leads only; see MyHeritage below |
+| Geni, moikrewni, forebears | ✗ bot wall | ✓ partly | | Leads only |
 | WikiTree API | ✓ with an honest User-Agent | ✓ | | `record_sources.py --show int-wikitree`; a sandbox may refuse the host |
 | GOV / GenWiki / GEDBAS | GOV `/api/` and GEDBAS ✓; GOV pages and GenWiki ✗ | ✓ | | `record_sources.py --show de-gov`, `de-gedbas` |
 | Krakovsky uploads (uk.wikisource) | ✓ MediaWiki API | ✓ | | `record_sources.py --show ua-wikisource` |
@@ -54,15 +55,19 @@ The Polish ones answer a plain request (checked Dec 2026). Take URL and paramete
 - Czech portals: regional archive by place → "Matriky".
 - Lithuanian EAIS: parish name in Lithuanian (genitive).
 
-## MyHeritage photos
+## MyHeritage
 
-**MyHeritage photos**: `OBJE FILE` URLs in a GEDCOM export (myheritageimages.com) expire (403). Run
+**User only, in every automation mode** (terms of 14 Oct 2026, section 2.6, checked Dec 2026): AI agents may not access the site
+or use its functions, and members may not give AI tools access to their account, even to search for themselves. The
+account can be closed. Tell the user this, also when they are signed in. Instead:
+- Hand over a short list (person, gap, what to look for). The user searches or reviews Smart Matches (other trees) and Record
+  Matches (collections), then names the lead; find the original record elsewhere and cite that.
+- The user exports their own tree as GEDCOM; work on the file offline.
+
+**Photos**: `OBJE FILE` URLs in a GEDCOM export (myheritageimages.com) expire (403). Run
 `gedcom_photos.py tree.ged --json photos.json --skip-living` to list each photo once with the people on
-it and a safe file name. Ask the user to sign in to MyHeritage in the browser pane; for each photo id open
-`https://www.myheritage.<tld>/photo-1<photoId>_<siteKey>_<siteKey>/x` (the siteKey is in any photo-page
-URL of the user's site), take the full-size URL matching `sites-cf.mhcache.com/e/1/…` (unescape `\/`),
-and save with `DL.batch` (`assets/browser/download.js`, gap ≥ 2.5 s). Skip photos showing living people
-unless asked. Check PDFs and photo backs — one "photo" was the back of a print with names and a date.
+it and a safe file name. The user downloads the photos they need from their own site by hand, using that list;
+don't script it. Skip photos showing living people unless asked. Check PDFs and photo backs — one "photo" was the back of a print with names and a date.
 
 ## Sources with real APIs
 

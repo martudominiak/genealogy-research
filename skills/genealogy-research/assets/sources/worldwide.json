@@ -1016,7 +1016,7 @@
   "automation": "manual",
   "status": "unverified",
   "checked": "2026-12",
-  "recipe": "Ask the user to search and paste matches; treat tree matches as leads.",
-  "limits": "Not tested."
+  "recipe": "The user searches and names the lead; treat tree matches as leads (search-other-sites.md, MyHeritage).",
+  "limits": "Terms of 14 Oct 2026 (2.6) ban AI tools, also on the member's own account."
  }
 ]
