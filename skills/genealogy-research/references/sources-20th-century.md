@@ -22,7 +22,7 @@ Decide the migration path before choosing sources — each leaves different reco
 | **Akcja Wisła** (1947) | Greek Catholic or Orthodox names (Teodor, Pelagia, Anastazja), Ukrainian Catholic graves abroad, family from Podkarpacie / Lublin / Przemyśl / Lemko region, destination Lower Silesia (e.g. Legnica area), Olsztyn, Szczecin, Gdańsk, Poznań regions | Transport and resettlement files in State Archives (PUR and voivodeship/county administration fonds); IPN holdings; Central Military Archive (CAW) files of Operational Group "Wisła"; home-parish **Greek Catholic** books (AP Przemyśl, AGAD, diocesan archives). After resettlement many families appear as Roman Catholic or Orthodox, sometimes with altered surname spelling |
 | **Voluntary settlers** from central/southern Poland | Same rite and region as relatives who stayed behind | Gmina residence registers, settler land grants (akty nadania), land registers (księgi wieczyste), the settler's home parish |
 | **Returnees (reemigranci)** from France, Belgium, Germany (1946–48), Yugoslavia, Bosnia | Children born in France/Belgium; father a miner; Wałbrzych/Lower Silesian mines | Destination-country records (sources-france.md), repatriation lists, mining company files |
-| **Deportees and soldiers returning** (Sybiraki, Anders Army, Polish Armed Forces in the West) | Gaps 1940–46 | Indeks Represjonowanych, Sybiraków Union branches, CAW, UK records for the Polish Armed Forces in the West (check the current request procedure) |
+| **Deportees and soldiers returning** (Sybiraki, Anders Army, Polish Armed Forces in the West) | Gaps 1940–46 | Indeks Represjonowanych, Sybiraków Union branches, CAW (`sources-poland-military.md`), UK records for the Polish Armed Forces in the West (check the current request procedure) |
 
 Don't assume "repatriated from the Kresy" just because the family lived in the Recovered Territories:
 check where the earliest known record actually places them (Drohojów near Przemyśl stayed in Poland,
@@ -88,8 +88,9 @@ and in locators contain errors.
   "osoba najbliższa" qualifies; others add IPN's declaration form for that case. The IPN inventory often
   returns unrelated families with the same German-origin surname — a surname match alone is not kinship.
 - Indeks Represjonowanych detail pages carry archive codes — decode them for the user (sources-east.md).
-- Central Military Archive (CAW, Warsaw-Rembertów): personnel files of the Polish Army; Polish
-  underground (AK) soldiers: IPN, the Warsaw Rising Museum biographies, local rosters.
+- **Soldiers, officers, decorated or independence activists**: Central Military Archive (CAW, now WBH), a free database and
+  scanned cards with birth date, birthplace and parents: `sources-poland-military.md`.
+- Polish underground (AK) soldiers: IPN, the Warsaw Rising Museum biographies, local rosters; some in WBH.
 
 ## 7. Access rules by country (summary — `record_access.py` encodes them)
 

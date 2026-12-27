@@ -11,7 +11,7 @@ Status checked December 2026. If a link fails, search for the site name.
 | wielkopolskie 15wp, pomorskie 11pm, kujawsko-pomorskie 02kp, warmińsko-mazurskie 14wm, zachodniopomorskie 16zp, lubuskie 04ls, dolnośląskie 01ds, opolskie 08op, śląskie 12sl (Upper Silesia) | `sources-poland-prussian.md` |
 | małopolskie 06mp, podkarpackie 09pk, Cieszyn Silesia, East Galicia | `sources-poland-galicia.md` |
 
-Born after ~1900 or moved after 1945: `sources-20th-century.md`. Kresy: `sources-east.md`. A "Polish" ancestor's
+Born after ~1900 or moved after 1945: `sources-20th-century.md`. Served in the Polish Army or independence movement: `sources-poland-military.md`. Kresy: `sources-east.md`. A "Polish" ancestor's
 records may be in Lviv, Vilnius, Grodno, Moscow or Berlin, a "German" one's in a Polish archive. Greek and Roman Catholics
 intermarried and appear in either book; Lutherans have separate books (Archion, state archives, FamilySearch);
 Jewish records are kept by civil district.

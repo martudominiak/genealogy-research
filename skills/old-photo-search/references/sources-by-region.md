@@ -32,7 +32,7 @@ A bare `200` is not proof. `audiovis.nac.gov.pl` and `szukajwarchiwach.gov.pl` r
 | Fundacja Ośrodka KARTA — archive | https://karta.org.pl/archiwum | 200 | Private family photos of the 20th century incl. Archiwum Wschodnie (Eastern Archive: Soviet deportations, Kresy). The old subdomains `fotografia.karta.org.pl` / `archiwum.karta.org.pl` redirect to a different site; `archiwumwschodnie.pl` gave no response on Dec 2026 — try via the KARTA site. |
 | Muzeum Powstania Warszawskiego photo archive | https://www.1944.pl/ | 200 | 1944 Warsaw, insurgents' portraits, with searchable bios. |
 | IPN | https://archiwum.ipn.gov.pl/ · https://inwentarz.ipn.gov.pl/ · https://katalog.bip.ipn.gov.pl/ | 200 | Occupation, Soviet and security-police photos; ID-card/arrest photos are in personal files (kwerenda, see `sources-20th-century.md` in the main skill). |
-| Centralne Archiwum Wojskowe (CBW) | https://cbw.wp.mil.pl/ | wall (Incapsula) — user | Military photos; personal military files go through CAW kwerenda, not a photo search. |
+| Centralne Archiwum Wojskowe (CBW) | https://cbw.wp.mil.pl/ | wall (Incapsula) — user | Military photos; personal files (some with a photo) are ordered from WBH/CAW by reference number, not found by a photo search. |
 | Geoportal (historical aerial photos) | https://mapy.geoportal.gov.pl/imap/Imgp_2.html | 200, JS | Archival orthophotos by year: find the farmstead/house before 1945 or 1970s. WMS capabilities also answer. |
 | Zabytek.pl, NID | https://zabytek.pl/pl · https://nid.pl/ | 200 | Monument records with historic photos (churches, manors, synagogues). |
 | Polska Niezwykła | https://polskaniezwykla.pl/ | 200 | Place pages, mostly modern; useful for "where is that church". |

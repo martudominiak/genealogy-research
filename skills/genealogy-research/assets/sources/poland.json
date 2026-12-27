@@ -675,5 +675,83 @@
   "tricks": [
    "Especially valuable where Congress Poland Lutheran parish registers were destroyed (e.g. Węgrów)."
   ]
+ },
+ {
+  "id": "pl-wbh-personnel",
+  "name": "WBH/CAW personnel database (Central Military Archive)",
+  "url": "https://wbh-wyszukiwarka.wp.mil.pl/pl/skany/wyszukiwarka_zaawansowana/",
+  "countries": [
+   "PL",
+   "UA",
+   "BY",
+   "LT"
+  ],
+  "types": [
+   "military",
+   "persecution"
+  ],
+  "content": "index",
+  "coverage": "About 593,000 entries: Polish Army personnel and decoration files 1918-1939, Haller's Army, Greater Poland insurgents, prisoners of 1939, 1945-1948 registrations and returnees from the West.",
+  "login": "none",
+  "automation": "browser",
+  "status": "verified",
+  "checked": "2026-12",
+  "recipe": "Open the query URL in a browser, then 'Detale' for each entry. Categories, reference numbers and ordering: references/sources-poland-military.md.",
+  "query": {
+   "url": "https://wbh-wyszukiwarka.wp.mil.pl/pl/skany/wyszukiwarka_bazy_personalne/?nazwisko={surname}&imie=[[{given}]]&imie_ojca=&miejsce_urodzenia=[[{place}]]&kategoria_bazy_osobowej=&sygnatury=&strona={page}",
+   "defaults": {
+    "page": "1"
+   }
+  },
+  "filters": [
+   {
+    "param": "imie_ojca",
+    "does": "father's given name"
+   },
+   {
+    "param": "kategoria_bazy_osobowej",
+    "does": "category",
+    "values": "1-7, 9, 10, 12-14; list in sources-poland-military.md"
+   },
+   {
+    "param": "sygnatury",
+    "does": "reference number"
+   }
+  ],
+  "wildcards": "None. The surname matches any part of the name, so use a stem (Sosnkowsk for -ski and -ska).",
+  "paging": "25 rows a page, strona=2",
+  "response": "HTML table: surname, given name, father, birth date, birthplace, reference; the detail page adds rank and any scan.",
+  "access_note": "Scripts get a bot challenge; a normal browser loads it (checked Dec 2026).",
+  "robots": "search host has no robots.txt (404) (checked 2026-12)",
+  "tricks": [
+   "Diacritics count: Smigly gives 0, Śmigły 3.",
+   "No birth-year filter; unknown parameters are ignored silently.",
+   "A zero is not a negative for surnames F-Ż: search pl-wbh-cards too."
+  ]
+ },
+ {
+  "id": "pl-wbh-cards",
+  "name": "WBH/CAW personnel and decorations card index (scanned drawers F-Ż)",
+  "url": "https://wbh-wyszukiwarka.wp.mil.pl/pl/skany/wyszukiwarka_zaawansowana/",
+  "countries": [
+   "PL"
+  ],
+  "types": [
+   "military"
+  ],
+  "content": "scans",
+  "coverage": "348 scanned drawers, surnames F to Ż, about 1,600-1,800 cards each: army personnel files and Independence Cross or Medal files, incl. rejected applications.",
+  "login": "none",
+  "automation": "browser",
+  "status": "verified",
+  "checked": "2026-12",
+  "recipe": "Pick the drawer whose range covers the surname, open https://wbh-wyszukiwarka.wp.mil.pl/pl/skany/wyszukiwarka_kartoteka_personalno_odznaczeniowa/?szufladka=PIET-PIN&strona=N and binary-search the pages by thumbnail. Steps: references/sources-poland-military.md.",
+  "paging": "25 cards a page, strona=N, about 70 pages a drawer",
+  "access_note": "Scripts get a bot challenge; a normal browser loads it (checked Dec 2026).",
+  "robots": "search host has no robots.txt (404) (checked 2026-12)",
+  "tricks": [
+   "Not indexed by name. Cards exist for people the personnel database does not return.",
+   "No drawers for A-E: use pl-wbh-personnel."
+  ]
  }
 ]
